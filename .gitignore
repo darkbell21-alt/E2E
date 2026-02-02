@@ -1,0 +1,45 @@
+# Build outputs
+/build/
+/target/
+out/
+
+# Gradle
+/.gradle/
+gradle-app.setting
+
+# IDEs and editors
+/.idea/
+/.vs/
+*.iml
+/.classpath
+/.project
+/.settings/
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+
+# Logs and temp
+*.log
+*.tmp
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Archives and media (large files)
+*.zip
+*.tar.gz
+*.rar
+*.7z
+*.mp4
+*.mov
+*.avi
+
+# Secrets / env
+.env
+*.key
+*.pem
